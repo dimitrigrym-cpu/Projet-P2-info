@@ -12,7 +12,7 @@ Concernant les prérequis pour l'exécution du code, nous en avons plusieurs : u
 
 
 Si ces quatre éléments (le fichier CSV, le programme et les deux dossiers `output` et `images`) ne sont pas dans le même dossier, notre code ne fonctionnera pas, car nous avons décidé d'ouvrir notre fichier en chemin relatif.
-
+Le fichier CSV doit utiliser le point-virgule (`;`) comme séparateur. Sa première ligne est un en-tête, elle est donc ignorée par le programme. Les colonnes utilisées sont les suivantes (la numérotation commence à 0) :
 
 Vous trouverez dans le github : le read me; le code seul; ainsi qu'un fichier contenant : le code, le csv data_real et les dossiers output et images (ainsi que les résultats que nous avons eu avec).
 
